@@ -20,7 +20,7 @@ func main() {
 	apiRouter := router.Group("/api")
 	apiRouter.GET("/hello", func(c *gin.Context) {
 		c.JSON(http.StatusOK, gin.H{
-			"message": "hello from gin",
+			"message": "hello from Pay Austria",
 			"time":    time.Now().UTC().Format(time.RFC3339),
 		})
 	})
